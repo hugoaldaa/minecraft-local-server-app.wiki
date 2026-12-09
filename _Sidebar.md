@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" width="64" height="64" alt="Minecraft Local Server Manager">
+  <img src="https://raw.githubusercontent.com/wiki/hugoaldaa/minecraft-local-server-app/icon.png" width="64" height="64" alt="Minecraft Local Server Manager">
 </p>
 
 <p align="center">
